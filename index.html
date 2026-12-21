@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sara Darwish Personal Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/devicon@2.16.0/devicon.min.css">
+<style>
+:root{color-scheme:dark;--bg:#07051a;--ink:#eeeaff;--mut:#a8a3c7;--card:rgba(255,255,255,.045);--bd:rgba(255,255,255,.09);--v1:#6366f1;--v2:#a855f7;--cy:#22d3ee;--grad:linear-gradient(90deg,#6366f1,#a855f7)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Poppins,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.1;font-weight:700}
+a{color:inherit}p{margin:0}button{font:inherit;color:inherit;cursor:pointer}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,36px)}
+.gt{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:13px;padding:5px 13px;border-radius:99px;border:1px solid var(--bd);background:rgba(255,255,255,.04);color:#d6d1f5}
+:focus-visible{outline:2px solid var(--v2);outline-offset:3px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+.bgfx{position:fixed;inset:0;z-index:-1;pointer-events:none;background:
+radial-gradient(600px 500px at 8% 12%,rgba(99,102,241,.28),transparent 70%),
+radial-gradient(560px 520px at 92% 30%,rgba(34,211,238,.14),transparent 70%),
+radial-gradient(700px 600px at 50% 110%,rgba(168,85,247,.22),transparent 70%),var(--bg)}
+.bgfx::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(ellipse at center,#000 30%,transparent 80%)}
+nav{position:sticky;top:0;z-index:30;background:rgba(7,5,26,.7);backdrop-filter:blur(14px);border-bottom:1px solid var(--bd)}
+nav .wrap{display:flex;align-items:center;height:64px;gap:16px}
+.logo{flex:none;font-weight:800;font-size:22px;text-decoration:none}
+.nl{margin-left:auto;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.nl a{flex:none;text-decoration:none;font-size:15px;color:var(--mut);padding:8px 12px;position:relative}
+.nl a:hover,.nl a.cur{color:#fff}
+.nl a.cur::after{content:"";position:absolute;left:12px;right:12px;bottom:2px;height:2px;border-radius:2px;background:var(--grad)}
+@media(max-width:600px){.nl a{padding:8px 7px;font-size:14px}.nl a:first-child{display:none}}
+</style>
+<div class="bgfx"></div>
+<nav><div class="wrap"><a class="logo gt" href="#home">Sara.</a><div class="nl"><a href="#home">Home</a><a href="#about">About</a><a href="#portfolio">Portfolio</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></div></nav>
+
+<style>
+.hero{overflow:clip}.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center;min-height:min(88vh,780px);padding-top:40px;padding-bottom:40px}
+.badge{display:inline-flex;gap:8px;align-items:center;font-size:13px;padding:6px 14px;border-radius:99px;border:1px solid rgba(168,85,247,.35);background:rgba(99,102,241,.12);color:#cfc8ff}
+.badge i{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 8px #4ade80}
+.hero h1{font-size:clamp(44px,6.6vw,78px);font-weight:800;margin:20px 0 10px;letter-spacing:-1px}
+.hero h1 span{display:block}
+.type{font-size:clamp(19px,2.2vw,24px);color:#e4dfff;min-height:1.6em}
+.type b{font-weight:500}.type i{display:inline-block;width:2px;height:1.05em;background:var(--v2);vertical-align:-3px;margin-left:3px;animation:cur 1s steps(1) infinite}
+@keyframes cur{50%{opacity:0}}
+.hero .lead{color:var(--mut);max-width:34em;margin:14px 0 22px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0}
+.bt{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:12px;border:1px solid var(--bd);background:rgba(255,255,255,.05);text-decoration:none;font-weight:600;font-size:15px;transition:.25s}
+.bt:hover{border-color:rgba(168,85,247,.6);box-shadow:0 0 22px rgba(168,85,247,.3)}
+.bt.p{background:var(--grad);border:0}
+.soc{display:flex;gap:12px}
+.soc a{width:46px;height:46px;display:grid;place-items:center;border-radius:12px;border:1px solid var(--bd);background:rgba(255,255,255,.04);transition:.25s}
+.soc a:hover{transform:translateY(-3px);border-color:var(--v2);box-shadow:0 0 18px rgba(168,85,247,.35)}
+.soc svg{width:20px;height:20px;fill:#d6d1f5}
+.ph{position:relative;justify-self:center;width:min(420px,88%);aspect-ratio:1}
+.ph::before{content:"";position:absolute;inset:-6%;border-radius:50%;background:conic-gradient(from 0deg,#6366f1,#a855f7,#22d3ee,#6366f1);filter:blur(28px);opacity:.55;animation:spin 9s linear infinite}
+.ph img{position:relative;width:100%;height:100%;object-fit:cover;border-radius:50%;border:4px solid rgba(255,255,255,.12)}
+.ring{position:absolute;inset:-9%;border-radius:50%;border:1px dashed rgba(168,85,247,.45);animation:spin 40s linear infinite}
+.orb{position:absolute;width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:rgba(20,16,48,.85);border:1px solid rgba(168,85,247,.45);backdrop-filter:blur(6px);font-size:26px;box-shadow:0 0 18px rgba(99,102,241,.35);animation:bob 4s ease-in-out infinite}
+.orb.a{top:4%;left:-4%}.orb.b{top:12%;right:-6%;animation-delay:-1s}.orb.c{bottom:6%;left:2%;animation-delay:-2s}.orb.d{bottom:0;right:4%;animation-delay:-3s}
+@keyframes spin{to{transform:rotate(1turn)}}@keyframes bob{50%{transform:translateY(-10px)}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);min-height:0;text-align:left}.ph{order:-1;width:min(300px,72%)}}
+</style>
+<header class="hero" id="home"><div class="wrap">
+ <div>
+  <span class="badge"><i></i>Computer Engineering · LAU</span>
+  <h1><span>AI &amp; Hardware</span><span class="gt">Engineer</span></h1>
+  <p class="type"><b id="typed"></b><i></i></p>
+  <p class="lead">I build across the whole stack of a system, from op-amps and logic gates to microcontrollers and deep learning, with a focus on AI and computer vision.</p>
+  <div style="display:flex;flex-wrap:wrap;gap:8px"><span class="chip">Python</span><span class="chip">PyTorch</span><span class="chip">C++</span><span class="chip">Assembly</span><span class="chip">LTspice</span></div>
+  <div class="btns"><a class="bt p" href="#portfolio">View projects →</a><a class="bt" href="#contact">Contact me</a></div>
+  <div class="soc">
+   <a href="https://www.linkedin.com/in/sara-darwish-b62480320" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></a>
+   <a href="https://github.com/sara-darwishh" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.3 1.9 1.3 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg></a>
+  </div>
+ </div>
+ <div class="ph">
+  <div class="ring"></div>
+  <img src="img/me.jpg" alt="Portrait of Sara Darwish">
+  <span class="orb a"><i class="devicon-python-plain colored"></i></span>
+  <span class="orb b"><i class="devicon-pytorch-original colored"></i></span>
+  <span class="orb c"><i class="devicon-cplusplus-plain colored"></i></span>
+  <span class="orb d"><i class="devicon-raspberrypi-line colored"></i></span>
+ </div>
+</div></header>
+
+<style>
+section{padding:90px 0}
+.st{text-align:center;margin-bottom:44px}
+.st h2{font-size:clamp(34px,5vw,50px);font-weight:800}
+.st p{color:var(--mut);margin-top:10px}
+.ab{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:44px;align-items:center}
+.ab h3{font-size:clamp(28px,3.6vw,40px);font-weight:700}
+.ab .t{color:#cfcae8;margin-top:16px}
+.ab .t+.t{margin-top:12px}
+.kv{display:grid;gap:14px}
+.kv .gpa{display:block!important;padding:22px!important}.kv .gpa .n{font-size:48px;top:10px}.kv>div:not(.gpa){display:flex;gap:14px;align-items:center;padding:16px 18px;border-radius:16px;background:var(--card);border:1px solid var(--bd)}
+.kv b{font-size:15px;font-weight:600}.kv span{display:block;font-size:13px;color:var(--mut)}
+.kv i{flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(99,102,241,.18);font-style:normal;font-size:20px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:44px}
+.sc{position:relative;padding:22px;border-radius:18px;background:var(--card);border:1px solid var(--bd);transition:.3s;overflow:hidden}
+.sc:hover{transform:translateY(-4px);border-color:rgba(168,85,247,.5);background:rgba(99,102,241,.08)}
+.sc .n{position:absolute;right:22px;top:16px;font-size:40px;font-weight:800}
+.sc svg{width:44px;height:44px;padding:10px;border-radius:50%;background:rgba(255,255,255,.07);fill:none;stroke:#d6d1f5;stroke-width:2}
+.sc h4{margin:16px 0 2px;font-size:13px;letter-spacing:.5px;font-weight:600;color:#d6d1f5}
+.sc p{font-size:13px;color:var(--mut)}
+@media(max-width:860px){.ab{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="about"><div class="wrap">
+ <div class="st rv"><h2 class="gt">About Me</h2><p>From logic gates to neural networks</p></div>
+ <div class="ab rv">
+  <div>
+   <h3>Hello, I'm <span class="gt">Sara Darwish</span></h3>
+   <p class="t">A Computer Engineering student at the Lebanese American University who likes working at every layer of a system: analog circuits, digital logic, microcontroller assembly, then C++, databases and deep learning.</p>
+   <p class="t">My main focus is AI, especially computer vision, and I care about using it for problems people actually face, like personal safety and medical imaging.</p>
+   <div class="btns"><a class="bt p" href="https://www.linkedin.com/in/sara-darwish-b62480320">LinkedIn profile</a><a class="bt" href="#portfolio">View projects</a></div>
+  </div>
+  <div class="kv">
+   <div class="sc gpa"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/></svg><span class="n gt">3.84</span><h4>GPA</h4><p>High Distinction since 2024 · Dean's Distinguished List every semester</p></div>
+   <div><i>🎓</i><p><b>B.E. Computer Engineering</b><span>Lebanese American University · 2028</span></p></div>
+   <div><i>🏆</i><p><b>Guinness World Record holder</b><span>KANZ, Artificial Intelligence · 2026</span></p></div>
+   <div><i>⭐</i><p><b>LIFE Scholar</b><span>Scholarship and leadership program · 2024 to 2028</span></p></div>
+  </div>
+ </div>
+</div></section>
+
+<style>
+.tb{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:6px;border-radius:18px;background:var(--card);border:1px solid var(--bd);max-width:860px;margin:0 auto 36px}
+.tb button{min-height:56px;border:0;border-radius:13px;background:transparent;color:var(--mut);font-weight:600;font-size:15px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;transition:.25s}
+.tb button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2}
+.tb button[aria-selected=true]{background:linear-gradient(135deg,rgba(99,102,241,.45),rgba(168,85,247,.35));color:#fff;box-shadow:0 0 20px rgba(99,102,241,.3)}
+@media(max-width:560px){.tb button{font-size:13px}}
+.pg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media(max-width:960px){.pg{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){.pg{grid-template-columns:minmax(0,1fr)}}
+.pc{display:flex;flex-direction:column;border-radius:20px;background:var(--card);border:1px solid var(--bd);overflow:hidden;transition:.35s;animation:up .5s ease both}
+.pc:hover{transform:translateY(-6px);border-color:rgba(168,85,247,.5);box-shadow:0 14px 40px rgba(99,102,241,.22)}
+@keyframes up{from{opacity:0;transform:translateY(16px)}}
+.pc .im{margin:12px 12px 0;border-radius:14px;overflow:hidden;background:#0c0a24;border:1px solid var(--bd);aspect-ratio:16/10;display:grid;place-items:center}
+.pc .im svg{width:100%;height:100%;display:block}
+.pc .bd{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.pc .k{font-size:12.5px;color:var(--cy);font-weight:500}
+.pc h3{font-size:20px;font-weight:600}
+.pc p{color:var(--mut);font-size:14.5px;flex:1}
+.pc .ft{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+.pc .ft span{font-size:12.5px;color:#cfc8ff}
+.dt{min-height:40px;padding:0 14px;border-radius:10px;border:1px solid var(--bd);background:rgba(255,255,255,.06);font-size:14px;font-weight:600}
+.dt:hover{border-color:var(--v2)}
+.pc .im img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}.cert .im{aspect-ratio:16/11;padding:0;cursor:zoom-in;position:relative;width:auto;background:#fff}.cert .im img{transition:transform .5s}.cert:hover .im img{transform:scale(1.05)}.cnt{position:absolute;right:10px;bottom:10px;font-size:12px;padding:3px 10px;border-radius:99px;background:rgba(7,5,26,.8);color:#fff}
+.ts{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:16px}
+.ti{display:flex;flex-direction:column;align-items:center;gap:10px;padding:22px 10px;border-radius:18px;background:var(--card);border:1px solid var(--bd);transition:.3s;animation:up .5s ease both;text-align:center}
+.ti:hover{transform:translateY(-4px) scale(1.03);border-color:rgba(168,85,247,.5)}
+.ti i{font-size:46px;line-height:1}
+.ti .tx{width:50px;height:46px;display:grid;place-items:center;border-radius:12px;background:var(--grad);font:700 14px 'JetBrains Mono',monospace;color:#fff;font-style:normal}
+.ti span{font-size:14px;font-weight:500}
+</style>
+<section id="portfolio"><div class="wrap">
+ <div class="st rv"><h2 class="gt">Portfolio Showcase</h2><p>Projects, certificates and the tools I build with.</p></div>
+ <div class="tb rv" role="tablist">
+  <button role="tab" aria-selected="true" data-t="sw"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>Software</button>
+  <button role="tab" aria-selected="false" data-t="hw"><svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg>Hardware</button>
+  <button role="tab" aria-selected="false" data-t="ce"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></svg>Certificates</button>
+  <button role="tab" aria-selected="false" data-t="tk"><svg viewBox="0 0 24 24"><path d="M12 2l9 5-9 5-9-5z"/><path d="M3 12l9 5 9-5M3 17l9 5 9-5"/></svg>Tech Stack</button>
+ </div>
+ <div id="pane"></div>
+</div></section>
+
+<style>
+.ex{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:18px}
+.ex article{padding:22px;border-radius:20px;background:var(--card);border:1px solid var(--bd);transition:.3s;position:relative}
+.ex article:hover{transform:translateY(-4px);border-color:rgba(168,85,247,.5)}
+.ex .d{font-size:12.5px;color:var(--cy)}
+.ex h3{font-size:18px;font-weight:600;margin:8px 0 2px}
+.ex .o{font-size:13.5px;color:#cfc8ff;margin-bottom:10px}
+.ex p:last-child{font-size:14px;color:var(--mut)}
+.xp{display:grid;grid-template-columns:150px 40px minmax(0,1fr);gap:0 18px;max-width:940px;margin:0 auto}
+.xd{text-align:right;padding-top:6px}.xd b{display:block;font-size:22px;font-weight:700}.xd span{color:var(--mut);font-size:14px}
+.xl{position:relative;display:flex;justify-content:center}.xl::before{content:"";position:absolute;top:14px;bottom:0;width:2px;background:linear-gradient(#a855f7,rgba(99,102,241,0))}
+.xl i{position:relative;width:18px;height:18px;margin-top:10px;border-radius:50%;background:var(--grad);box-shadow:0 0 0 6px rgba(168,85,247,.18),0 0 22px #a855f7}
+.xc{padding-bottom:10px}.xc h3{font-size:clamp(26px,3.4vw,36px);font-weight:700;margin:10px 0 6px}.xc .o{color:#cfc8ff;font-size:15px;margin-bottom:12px}.xc>p:not(.o){color:#cfcae8;font-size:16.5px;max-width:40em}
+.xt{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:16px}.xt span{position:relative;padding-left:16px;font-size:14px;color:#d6d1f5}.xt span::before{content:"";position:absolute;left:0;top:.55em;width:7px;height:7px;border-radius:50%;background:var(--cy)}
+@media(max-width:640px){.xp{grid-template-columns:24px minmax(0,1fr)}.xd{grid-column:2;text-align:left;display:flex;gap:8px;align-items:baseline}.xd b{font-size:18px}.xl{grid-row:1/3;grid-column:1}.xc{grid-column:2}}
+.ta{display:flex;gap:22px;align-items:flex-start;padding:28px;border-radius:22px;background:linear-gradient(135deg,rgba(99,102,241,.16),rgba(168,85,247,.08));border:1px solid rgba(168,85,247,.35);max-width:900px;margin:0 auto}
+.ta .ic{flex:none;width:64px;height:64px;border-radius:18px;background:var(--grad);display:grid;place-items:center}.ta .ic svg{width:32px;height:32px;fill:none;stroke:#fff;stroke-width:2}
+.ta .d,.vb .d{font-size:13px;color:var(--cy)}.ta h3{font-size:24px;font-weight:700;margin:6px 0 2px}.ta .o,.vb .o{font-size:14px;color:#cfc8ff;margin-bottom:10px}.ta p:last-child{color:#cfcae8}
+.now{margin-left:6px;font-size:11.5px;padding:2px 9px;border-radius:99px;background:rgba(74,222,128,.14);color:#86efac}
+.vh{text-align:center;font-size:28px;font-weight:700;margin:64px 0 26px}
+.vg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:16px}
+.vg article{border-radius:20px;background:var(--card);border:1px solid var(--bd);overflow:hidden;transition:.3s;display:flex;flex-direction:column}
+.vg article:hover{transform:translateY(-4px);border-color:rgba(168,85,247,.5)}
+.vi{aspect-ratio:4/3;background:#fff;overflow:hidden}.vi img,.vi svg{width:100%;height:100%;display:block}.vi img{object-position:top}
+.vb{padding:18px}.vb h3{font-size:17px;font-weight:600;margin:6px 0 2px}.vb p:last-child{font-size:14px;color:var(--mut)}
+@media(max-width:560px){.ta{flex-direction:column;padding:22px}}
+.ex .now{margin-left:4px;font-size:11.5px;padding:2px 9px;border-radius:99px;background:rgba(74,222,128,.14);color:#86efac}
+</style>
+<section id="experience"><div class="wrap">
+ <div class="st rv"><h2 class="gt">Experience</h2><p>Teaching and giving back.</p></div>
+ <div class="xp rv">
+  <div class="xd"><b>Sep 2026</b><span>to now</span></div>
+  <div class="xl"><i></i></div>
+  <div class="xc">
+   <span class="now">Current role</span>
+   <h3>Teaching Assistant, <span class="gt">Logic Design</span></h3>
+   <p class="o">Lebanese American University · Department of Electrical and Computer Engineering</p>
+   <p>Selected by the Engineering Department to lead weekly tutoring sessions and hold office hours, helping students understand the course concepts and prepare for exams.</p>
+   <div class="xt"><span>Weekly tutoring sessions</span><span>Office hours</span><span>Exam preparation</span></div>
+  </div>
+ </div>
+ <h3 class="vh rv">Volunteering</h3>
+ <div class="vg" id="vol"></div>
+</div></section>
+
+<style>
+.ct{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:640px;margin:0 auto}
+.ct a{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;padding:30px 18px;border-radius:20px;background:var(--card);border:1px solid var(--bd);text-decoration:none;transition:.3s}
+.ct a:hover{transform:translateY(-5px);border-color:rgba(168,85,247,.55);box-shadow:0 0 30px rgba(99,102,241,.25)}
+.ct svg{width:54px;height:54px;padding:14px;border-radius:16px;background:var(--grad);fill:#fff}
+.ct span{font-size:13px;color:var(--mut)}
+.ct b{font-weight:600;font-size:16px;overflow-wrap:anywhere}
+@media(max-width:760px){.ct{grid-template-columns:minmax(0,1fr)}}
+footer{text-align:center;color:var(--mut);font-size:14px;padding:30px 0;border-top:1px solid var(--bd)}
+</style>
+<section id="contact"><div class="wrap">
+ <div class="st rv"><h2 class="gt">Contact Me</h2><p>Got a question or an opportunity? Reach out.</p></div>
+ <div class="ct rv">
+  <a href="https://github.com/sara-darwishh"><svg viewBox="0 0 24 24"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.3 1.9 1.3 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg><span>GitHub</span><b>sara-darwishh</b></a>
+  <a href="https://www.linkedin.com/in/sara-darwish-b62480320"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg><span>LinkedIn</span><b>sara-darwish</b></a>
+ </div>
+</div></section>
+<footer>© 2026 Sara Darwish · Beirut, Lebanon · Computer Engineering at LAU</footer>
+
+<style>
+dialog{width:min(980px,94vw);max-height:90vh;padding:0;border-radius:22px;border:1px solid rgba(168,85,247,.35);background:#0e0b26;color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.6)}
+dialog::backdrop{background:rgba(5,3,18,.75);backdrop-filter:blur(6px)}
+.mo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px;padding:28px}
+.x{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:12px;border:1px solid var(--bd);background:rgba(255,255,255,.06);font-size:20px}
+.mo h3{font-size:clamp(26px,3.4vw,36px);font-weight:800;margin:6px 0 12px}
+.mo .k{color:var(--cy);font-size:13px}
+.mo p{color:#cfcae8;font-size:15px}
+.mo .im{border-radius:16px;overflow:hidden;border:1px solid var(--bd);background:#0c0a24}
+.mo .im svg,.mo .im img{width:100%;display:block}
+.mo .ph2{margin-top:14px}
+.mo .ph2 img{border-radius:14px;border:1px solid var(--bd);width:100%;max-height:300px;object-fit:cover;display:block}
+.mo .ph2 small{display:block;color:var(--mut);font-size:12.5px;margin-top:6px}
+.kf{margin-top:18px;padding:18px;border-radius:16px;background:var(--card);border:1px solid var(--bd)}
+.kf h4{margin:0 0 10px;font-size:16px}
+.kf ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.kf li{position:relative;padding-left:18px;font-size:14.5px;color:#cfcae8}
+.kf li::before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;border-radius:50%;background:var(--v2)}
+.gal .main{display:block;width:100%;padding:0;border:1px solid var(--bd);border-radius:16px;overflow:hidden;background:#fff;cursor:zoom-in}
+.gal .main img{width:100%;max-height:440px;object-fit:contain;display:block;background:#0c0a24}
+.gal .cap{display:block;color:var(--mut);font-size:13px;margin-top:8px}
+.th{display:flex;gap:8px;margin-top:10px;overflow-x:auto;padding-bottom:4px}
+.th button{flex:none;width:86px;height:58px;padding:0;border-radius:10px;overflow:hidden;border:2px solid transparent;background:#0c0a24;opacity:.6}
+.th button.on{border-color:var(--v2);opacity:1}
+.th img{width:100%;height:100%;object-fit:cover;display:block}
+.mo.one{grid-template-columns:minmax(0,1fr)}.mo.one .gal .main img{max-height:56vh}
+#lb{position:fixed;inset:0;z-index:5;background:rgba(5,3,18,.94);display:grid;place-items:center;padding:20px;cursor:zoom-out}
+#lb[hidden]{display:none}#lb img{max-width:100%;max-height:88vh;border-radius:10px}#lb span{position:absolute;bottom:14px;color:var(--mut);font-size:13px}
+.mo .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+@media(max-width:760px){.mo{grid-template-columns:minmax(0,1fr);padding:22px}}
+</style>
+<dialog id="dlg" aria-label="Project details"><div id="lb" hidden><img alt="Full size view"><span>Click anywhere to close</span></div><div style="position:relative"><button class="x" id="dx" aria-label="Close" style="z-index:2"></button><div class="mo" id="mo"></div></div></dialog>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+/* typing */
+const words=['Computer Engineering Student','AI & Computer Vision','Logic Design TA','From op-amps to deep learning'];let wi=0,ci=0,del=false;const ty=$('typed');
+(function tick(){const w=words[wi];ty.textContent=w.slice(0,ci);if(!del&&ci<w.length)ci++;else if(!del){del=true;return setTimeout(tick,1500)}else if(ci>0)ci--;else{del=false;wi=(wi+1)%words.length}setTimeout(tick,del?40:80)})();
+$('dx').textContent='×';
+
+/* ---------- schematic helpers (purple theme) ---------- */
+const W=p=>`<polyline class="w" points="${p}"/>`,F=p=>`<polyline class="w fl" points="${p}"/>`;
+const tx=(x,y,s,c='lb',a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" class="${c}">${s}</text>`;
+const dot=(x,y)=>`<circle cx="${x}" cy="${y}" r="3.4" fill="#22d3ee"/>`;
+const gnd=(x,y)=>`<path class="w" d="M${x} ${y}v8M${x-10} ${y+8}h20M${x-6} ${y+12}h12M${x-2} ${y+16}h4"/>`;
+function res(x,y,len,v){const n=6,s=(len-20)/n;let d=`M${x} ${y}`+(v?'v10':'h10'),c=-7;d+=v?`l${c} ${s/2}`:`l${s/2} ${c}`;for(let i=0;i<n-1;i++){const k=-2*c;d+=v?`l${k} ${s}`:`l${s} ${k}`;c=-c}d+=v?`l${-c} ${s/2}v10`:`l${s/2} ${-c}h10`;return`<path class="w" d="${d}"/>`}
+const cap=(x,y)=>`<path class="w" d="M${x} ${y}v14M${x-13} ${y+14}h26M${x-13} ${y+21}h26M${x} ${y+21}v14"/>`;
+const opamp=(x,y,n)=>`<path class="bx" d="M${x} ${y-32}L${x+62} ${y}L${x} ${y+32}Z"/>${tx(x+10,y-11,'−')}${tx(x+10,y+21,'+')}${tx(x+24,y+5,n,'l2')}`;
+const diode=(x,y)=>`<path class="w" d="M${x-14} ${y}h6M${x+12} ${y}h6"/><path d="M${x-8} ${y-9}L${x+8} ${y}L${x-8} ${y+9}Z" fill="#a78bfa"/><path class="w" d="M${x+9} ${y-9}v18"/>`;
+const arrows=(x,y,out)=>{const a=out?[[0,0],[10,-10]]:[[10,-10],[0,0]];return [0,9].map(o=>`<path class="w" d="M${x+o+a[0][0]} ${y+a[0][1]}L${x+o+a[1][0]} ${y+a[1][1]}"/>`).join('')};
+function block(x,y,w,h,t1,t2,pins){let s=`<rect class="bx" x="${x}" y="${y}" width="${w}" height="${h}" rx="6"/>`;if(pins)for(let i=1;i<=pins;i++){const px=x+i*w/(pins+1);s+=`<rect x="${px-3}" y="${y-6}" width="6" height="6" fill="#7c7aa8"/><rect x="${px-3}" y="${y+h}" width="6" height="6" fill="#7c7aa8"/>`}return s+tx(x+w/2,y+h/2+(t2?-3:5),t1,'bg')+(t2?tx(x+w/2,y+h/2+15,t2,'l2'):'')}
+const SVGW=(vb,inner)=>`<svg viewBox="${vb}" class="sch" role="img"><defs><radialGradient id="gl" cx="50%" cy="40%" r="70%"><stop offset="0" stop-color="#1b1650"/><stop offset="1" stop-color="#0c0a24"/></radialGradient></defs><rect width="100%" height="100%" fill="url(#gl)"/>${inner}</svg>`;
+
+const SCH={
+pulse:SVGW('0 0 820 330',`<rect x="58" y="70" width="44" height="110" rx="20" fill="#3b1d4a" stroke="#7c3aed"/>${tx(80,214,'fingertip','l2')}${diode(30,90)}${arrows(44,88,true)}${diode(30,150)}${arrows(42,141,false)}${tx(52,66,'IR LED','l2')}${tx(52,198,'photodiode','l2')}
+${F('48,150 120,150 120,136 160,136')}${opamp(160,120,'U1')}${W('160,104 150,104 150,64 162,64')}${res(162,64,60)}${W('222,64 234,64 234,120')}${tx(192,180,'gain stage','l2')}
+${F('222,120 250,120')}${res(250,120,64)}${dot(322,120)}${W('314,120 322,120 322,150')}${cap(322,150)}${gnd(322,185)}${tx(296,222,'RC low-pass','l2')}
+${F('322,120 344,120 344,136 360,136')}${opamp(360,120,'U2')}${W('360,104 350,104 350,64 362,64')}${res(362,64,60)}${W('422,64 434,64 434,120')}${tx(392,180,'2nd gain','l2')}
+${F('422,120 470,120 470,136 490,136')}${opamp(490,120,'CMP')}${W('490,104 480,104 480,60')}${tx(480,50,'Vref','l2')}${tx(522,180,'comparator','l2')}
+${F('552,120 590,120')}${dot(590,120)}${W('590,120 590,62 612,62')}${res(612,62,50)}<g class="blink">${diode(684,62)}</g>${W('702,62 716,62 716,72')}${gnd(716,72)}${tx(660,44,'beat LED','l2')}
+${F('590,120 590,240 620,240')}${res(620,240,50)}<circle cx="712" cy="240" r="22" class="bx"/>${W('670,240 700,240')}<path class="w" d="M700 228v24M700 234l18 -14v-22M700 246l18 14v16"/>${tx(712,306,'PN2222','l2')}${gnd(718,276)}<rect class="bx" x="700" y="162" width="36" height="32" rx="6"/>${tx(718,183,'BZ')}${W('736,178 770,178 770,160')}${tx(770,152,'+V','l2')}${tx(650,284,'alarm switch','l2')}`),
+att:SVGW('0 0 820 330',`${block(24,56,110,46,'Sensor A','door, outside')}${block(24,130,110,46,'Sensor B','door, inside')}
+${F('134,79 170,79 170,110 210,110')}${F('134,153 170,153 170,140 210,140')}${block(212,80,150,92,'FSM','flip-flops + gates',4)}
+${block(24,236,110,56,'555 timer','clock pulses',3)}${W('134,264 286,264 286,178')}${dot(286,264)}${W('286,264 480,264 480,178')}${block(212,232,150,40,'Lock','switch + entry timer')}
+${F('362,112 412,112')}${tx(388,102,'up','l2')}${F('362,140 412,140')}${tx(388,158,'down','l2')}${block(414,80,140,92,'Counter','5-bit up/down, 0–30',4)}
+${F('554,126 590,126')}${block(592,80,84,92,'Decoders','BCD → 7-seg',3)}${F('676,108 712,108')}${F('676,146 712,146')}
+<rect x="712" y="58" width="44" height="120" rx="6" fill="#1f0b16" stroke="#7f1d3a"/><rect x="760" y="58" width="44" height="120" rx="6" fill="#1f0b16" stroke="#7f1d3a"/><text x="734" y="134" text-anchor="middle" fill="#ff4d6d" font-family="JetBrains Mono" font-size="58" font-weight="600" class="glow">2</text><text x="782" y="134" text-anchor="middle" fill="#ff4d6d" font-family="JetBrains Mono" font-size="58" font-weight="600" class="glow">7</text>${tx(758,198,'displays','l2')}`),
+mco:SVGW('0 0 820 330',`<rect class="bx" x="308" y="40" width="204" height="256" rx="10"/>${tx(410,160,'MC9S12DT256','bg')}${tx(410,180,'HCS12 · Axiom CSMB12D','l2')}
+${[[70,'PB3–PB0'],[120,'AN05'],[170,'AN04'],[230,'IRQ']].map(([y,l])=>`${tx(316,y+4,l,'l2','start')}<rect x="300" y="${y-4}" width="8" height="8" fill="#7c7aa8"/>`).join('')}
+${[[70,'PB7–PB4'],[130,'PA0'],[180,'PA1'],[250,'PM3–PM5']].map(([y,l])=>`${tx(504,y+4,l,'l2','end')}<rect x="512" y="${y-4}" width="8" height="8" fill="#7c7aa8"/>`).join('')}
+<rect class="bx" x="104" y="56" width="96" height="28" rx="4"/>${[0,1,2,3].map(i=>`<rect x="${112+i*22}" y="61" width="14" height="18" rx="2" fill="${i%2?'#3a3866':'#a78bfa'}"/>`).join('')}${tx(152,104,'DIP SW3','l2')}${F('200,70 300,70')}
+${res(140,120,60)}<path class="w" d="M170 104l0 10M166 108l4 6l4 -6"/>${tx(170,144,'potentiometer','l2')}${F('200,120 300,120')}
+<circle cx="170" cy="172" r="16" class="bx"/>${arrows(140,160,false)}${tx(170,177,'Q')}${tx(170,202,'light sensor','l2')}${F('186,170 300,170')}
+<path class="w" d="M140 236h14M186 236h14M154 236l28 -10M162 220h18M171 220v4"/>${tx(170,256,'push button PB1','l2')}${F('200,236 250,236 250,230 300,230')}
+${[0,1,2,3].map(i=>`<g transform="translate(${580+i*58},70)"><path d="M-8 -9L8 0L-8 9Z" fill="#ff4d6d" opacity="${i==1?1:.35}"/><path class="w" d="M9 -9v18M-20 0h12M9 0h12"/></g>`).join('')}${tx(675,52,'on-board LEDs','l2')}${F('520,70 560,70')}
+${res(540,130,60)}${diode(624,130)}${W('642,130 660,130 660,140')}${gnd(660,140)}${res(540,180,60)}${diode(624,180)}${W('642,180 660,180 660,190')}${gnd(660,190)}${tx(735,134,'password OK','l2')}${tx(735,184,'darkness','l2')}
+${block(560,230,84,44,'74HC595','shift register')}${F('520,250 560,250')}${F('644,252 668,252')}<rect x="668" y="226" width="136" height="54" rx="5" fill="#9fc23a" stroke="#3a4a1a" stroke-width="3"/><text x="680" y="248" font-family="JetBrains Mono" font-size="14" fill="#1a2608">Enter</text><text x="680" y="268" font-family="JetBrains Mono" font-size="14" fill="#1a2608">Password</text>${tx(736,300,'LCD 8×2 over SPI','l2')}`)
+};
+
+/* software illustrations */
+const ART={
+himaya:SVGW('0 0 320 200',`<circle cx="160" cy="100" r="70" fill="none" stroke="#6366f1" stroke-opacity=".25" class="pulse"/><circle cx="160" cy="100" r="48" fill="none" stroke="#a855f7" stroke-opacity=".35"/><path d="M160 52l36 14v28c0 24-16 40-36 48-20-8-36-24-36-48V66z" fill="#2a1f66" stroke="#a78bfa" stroke-width="2.5"/><path d="M160 80a11 11 0 0 1 11 11c0 9-11 21-11 21s-11-12-11-21a11 11 0 0 1 11-11z" fill="#22d3ee"/><circle cx="160" cy="91" r="4" fill="#2a1f66"/><g stroke="#a78bfa" stroke-width="2.5" stroke-linecap="round"><path d="M238 86v28M248 78v44M258 90v20"/><path d="M82 86v28M72 78v44M62 90v20"/></g>`),
+cnn:SVGW('0 0 320 200',`${[0,1,2,3].map(r=>[0,1,2,3].map(c=>`<rect x="${34+c*16}" y="${52+r*16}" width="14" height="14" rx="2" fill="${['#a855f7','#6366f1','#22d3ee','#ec4899'][(r+c)%4]}" opacity="${.35+((r*3+c)%5)/8}"/>`).join('')).join('')}${[0,1,2].map(i=>`<rect x="${130+i*8}" y="${62+i*8}" width="44" height="44" rx="4" fill="#1d1854" stroke="#6366f1"/>`).join('')}${[0,1,2,3,4].map(i=>`<circle cx="226" cy="${56+i*22}" r="7" fill="#2a1f66" stroke="#a78bfa"/>`).join('')}<path d="M206 100L219 56M206 100L219 144M206 100L219 100M206 100L219 78M206 100L219 122" stroke="#7c7aa8"/>${['flower','tumor'].map((t,i)=>`<rect x="250" y="${70+i*36}" width="58" height="26" rx="13" fill="${i?'#3b1d4a':'#123344'}" stroke="${i?'#ec4899':'#22d3ee'}"/><text x="279" y="${87+i*36}" text-anchor="middle" font-size="12" fill="#eeeaff" font-family="Poppins">${t}</text>`).join('')}<path d="M100 84h22M182 84h16" stroke="#7c7aa8" stroke-dasharray="3 3"/>`),
+fraud:SVGW('0 0 320 200',`<rect x="36" y="54" width="120" height="78" rx="10" fill="url(#cd)"/><defs><linearGradient id="cd" x1="0" x2="1"><stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#a855f7"/></linearGradient></defs><rect x="50" y="72" width="22" height="16" rx="3" fill="#f0c66b"/><text x="50" y="116" font-family="JetBrains Mono" font-size="11" fill="#fff">•••• 0167</text><circle cx="148" cy="60" r="16" fill="#ff4d6d"/><text x="148" y="66" text-anchor="middle" font-size="18" font-weight="700" fill="#fff">!</text>${[[190,60,'#6366f1'],[214,90,'#a855f7'],[238,40,'#22d3ee'],[262,110,'#ec4899']].map(([x,h,c])=>`<rect x="${x}" y="${150-h}" width="18" height="${h}" rx="4" fill="${c}"/>`).join('')}<path d="M182 150h108" stroke="#7c7aa8"/><text x="236" y="172" text-anchor="middle" font-size="11" fill="#a8a3c7" font-family="Poppins">4 classifiers compared</text>`),
+exam:(()=>{const N=[[80,60,0],[160,40,1],[240,70,2],[110,140,1],[200,150,0],[270,140,1]],E=[[0,1],[1,2],[0,3],[1,3],[1,4],[2,4],[3,4],[4,5],[2,5]],C=['#6366f1','#22d3ee','#ec4899'];return SVGW('0 0 320 200',E.map(([a,b])=>`<line x1="${N[a][0]}" y1="${N[a][1]}" x2="${N[b][0]}" y2="${N[b][1]}" stroke="#4b4880" stroke-width="2"/>`).join('')+N.map(([x,y,c],i)=>`<circle cx="${x}" cy="${y}" r="17" fill="${C[c]}" stroke="#0c0a24" stroke-width="3"/><text x="${x}" y="${y+4}" text-anchor="middle" font-size="11" font-weight="600" fill="#fff" font-family="Poppins">E${i+1}</text>`).join('')+`<text x="160" y="190" text-anchor="middle" font-size="11" fill="#a8a3c7" font-family="Poppins">colour = time slot, no clashes</text>`)})(),
+safar:SVGW('0 0 320 200',`<path d="M30 140C80 60 130 150 180 90S270 60 292 110" fill="none" stroke="#a78bfa" stroke-width="2.5" stroke-dasharray="6 7"/>${[[30,140],[180,90],[292,110]].map(([x,y])=>`<path d="M${x} ${y-26}a12 12 0 0 1 12 12c0 10-12 22-12 22s-12-12-12-22a12 12 0 0 1 12-12z" fill="#ec4899"/><circle cx="${x}" cy="${y-14}" r="4" fill="#0c0a24"/>`).join('')}<g transform="translate(112,28)"><ellipse cx="22" cy="8" rx="22" ry="8" fill="#2a1f66" stroke="#22d3ee"/><path d="M0 8v30c0 4.4 9.8 8 22 8s22-3.6 22-8V8" fill="#1d1854" stroke="#22d3ee"/><path d="M0 22c0 4.4 9.8 8 22 8s22-3.6 22-8" fill="none" stroke="#22d3ee"/></g><text x="160" y="186" text-anchor="middle" font-size="11" fill="#a8a3c7" font-family="Poppins">MariaDB · traveler and staff portals</text>`)
+};
+
+const SW=[
+{cover:'img/him-bag.jpg',ev:[['img/him-bag.jpg','The finished wearable: everything fits in a cross-body bag'],['img/him-voice.jpg','AI-trained voice recognition module that triggers the alert'],['img/him-pi.jpg','Raspberry Pi with camera module for AI-monitored surveillance'],['img/him-gps-app.jpg','GPS emergency alert app showing the live location'],['img/him-gps-code.jpg','App logic that pans the map to the user\'s coordinates'],['img/him-leds.jpg','Testing the circuit and alert LEDs']],a:'himaya',k:'2nd place · IEEE Women in Engineering',t:'HIMAYA',d:'A wearable, AI-powered safety device against harassment, built around a Raspberry Pi.',tech:['AI','Voice recognition','Raspberry Pi','GPS','IoT'],f:['Voice recognition starts an alert hands-free','Sends the live GPS location in an emergency','Camera on the Raspberry Pi records evidence','Fingerprint authentication so only the owner can cancel'],when:'2025 to 2026'},
+{cover:'img/mri-1.jpg',link:['https://github.com/AyaSAbd/MRI-tumor-detection','View code on GitHub'],ev:[['img/mri-1.jpg','Model prediction (green) against the ground-truth tumor box (red)'],['img/mri-2.jpg','Another test scan: tumor detected and located'],['img/mri-3.jpg','Correct tumor prediction on an axial MRI slice'],['img/mri-data.jpg','Class balance of the cleaned dataset']],a:'cnn',k:'Computer vision',t:'Brain Tumor Detection in MRI',d:'Detects and locates brain tumors in MRI scans, tuned to miss as few tumors as possible.',tech:['Python','PyTorch','ResNet','YOLOv5','Transfer learning'],f:['Cleaned, mapped and augmented the MRI dataset, then 5-fold cross-validation','Compared Faster R-CNN, YOLOv5, a CNN and four ResNet models','Chose the model with 94.38% recall, since missing a tumor costs most','Final model: 80.11% accuracy, 82.76% F1'],when:'Spring 2025'},
+{cover:'img/fs-arena.jpg',ev:[['img/fs-arena.jpg','Model comparison: four classifiers ranked by average precision'],['img/fs-deploy.jpg','Final test: estimated cost cut from 1,141 to 360 units'],['img/fs-pr.jpg','Precision–recall curves of the four tuned models'],['img/fs-cm.jpg','Confusion matrices: default threshold against cost-optimised threshold'],['img/fs-cost.jpg','Sensitivity of the result to the assumed cost ratio']],a:'fraud',k:'Machine learning · COE 546',t:'FraudShield',d:'Credit card fraud detection on 284,807 transactions, where only 0.17% are fraud.',tech:['Python','Scikit-learn','Pandas','Jupyter'],f:['Time-ordered split so the model is always tested on the future','Compared four models: Logistic Regression won with AP 0.847','Tuned only the decision threshold, with a 20:1 cost for missed fraud','On unseen data: missed frauds 57 → 16, estimated cost −68.45%'],when:'Oct to Nov 2026'},
+{cover:'img/exam-0.jpg',ev:[['img/exam-0.jpg','Command Center dashboard'],['img/exam-1.jpg','Interactive conflict graph with greedy colouring'],['img/exam-4.jpg','Generated examination timetable'],['img/exam-3.jpg','Algorithm lab comparing vertex orders'],['img/exam-2.jpg','Group demo: our own exams scheduled with no clashes']],a:'exam',k:'C++ · Desktop app',t:'Smart University Exam Scheduling',d:'Builds clash-free exam timetables by coloring a conflict graph.',tech:['C++','OOP','Graph coloring','Qt / QML','JSON'],f:['Exams are nodes, shared students are edges','Graph coloring assigns the time slots','Qt/QML interface with JSON storage and unit tests'],when:'Sept to Nov 2026'},
+{cover:'img/safar-t01_home.jpg',ev:[['img/safar-erd.jpg','ER diagram of the database'],['img/safar-t01_home.jpg','Traveler portal: My Journey'],['img/safar-t02_explore.jpg','Explore destinations'],['img/safar-t06_budget.jpg','Budget planner'],['img/safar-s01_dash.jpg','Staff portal dashboard'],['img/safar-00_login.jpg','Login screen']],a:'safar',k:'Databases · COE 418',t:'SAFAR',d:'A Middle East travel planner on MariaDB with a Python GUI for travelers and staff.',tech:['MariaDB','SQL','Python','Docker'],f:['ER model designed from information requirements','SQL triggers enforce the business rules','Separate traveler and staff portals'],when:'Oct to Nov 2026'}];
+const HW=[
+{cover:'img/pulse-board.jpg',ev:[['img/pulse-board.jpg','The circuit built on the breadboard'],['img/pulse-amp.jpg','LTspice: sensor amplifier stage (UA741, gain set by Rf and Rg)'],['img/pulse-detect.jpg','LTspice: RC filter and comparator that turns beats into pulses'],['img/pulse-rate.jpg','LTspice: heart-rate threshold stage'],['img/pulse-bjt.jpg','LTspice: PN2222 transistor switch driving the buzzer'],['img/pulse-sim.jpg','LTspice simulation: amplified output against the sensor input'],['img/pulse-sim2.jpg','LTspice simulation: pulses and the rate voltage building up'],['img/pulse-board2.jpg','Close-up of the build']],s:'pulse',k:'ELE 402 · Electronics Lab',t:'Heart Pulse Monitor',d:'Reads your pulse through a fingertip, blinks an LED on each beat and sounds a buzzer above a set heart rate.',tech:['UA741 op-amps','PN2222','RC filter','LTspice'],f:['Op-amp gain stage and RC low-pass filter clean the signal','A comparator turns each beat into a pulse','A BJT switch drives the buzzer above the threshold','Every stage modeled in LTspice first'],when:'May 2026'},
+{cover:'img/att-board.jpg',ev:[['img/att-board.jpg','The full circuit on the breadboard'],['img/att-quartus.jpg','Quartus: top-level block diagram of the whole system'],['img/att-fsm.jpg','State diagram of the finite state machine'],['img/att-fsm-logic.jpg','Quartus: the FSM built from flip-flops and gates']],s:'att',k:'COE 322 · Logic Design Lab',t:'Smart Attendance System',d:'Counts students walking in and out of a classroom and shows the number live on seven-segment displays.',tech:['FSM','Counters','555 timer','Quartus'],f:['An FSM accepts only valid entry and exit sequences','5-bit up/down counter limited to 0–30','Door locks by switch or when entry time runs out'],when:'May 2026'},
+{ev:[['img/mco-flow.jpg','Program flowchart with both interrupt service routines'],['img/mco-sched.jpg','Task schedule produced by the 500 ms interrupt']],s:'mco',k:'COE 324 · Microprocessors Lab',t:'Password-Protected Multitasking',d:'An HCS12 assembly program that asks for a password on an LCD, then runs several tasks using interrupts.',tech:['HCS12','Assembly','Interrupts','SPI','ADC'],f:['4-bit password on DIP switches','A 500 ms timer interrupt switches between tasks','LED speed from a potentiometer, darkness LED and hex display','Push-button interrupt scrolls a message and powers down'],when:'Nov 2026'}];
+const CE=[
+{t:'Guinness World Record holder',o:'Most users in an AI video lesson, with Kanz and the Saudi Ministry of HR and Social Development',w:'July 2026',im:['img/cert-gwr.jpg']},
+{t:'Machine Learning Specialization',o:'DeepLearning.AI and Stanford Online, Coursera · 3 courses',w:'May to June 2026',im:['img/cert-ml3.jpg','img/cert-ml2.jpg','img/cert-ml1.jpg']},
+{t:'IEEE WIE Big Idea Pitch Competition',o:'2nd place · only Lebanese finalist team, with HIMAYA',w:'IEEE Women in Engineering',im:['img/cert-ieee.jpg']},
+{t:'Lebanon Youth Entrepreneurship Challenge, 3rd place',o:'National entrepreneurship competition',w:'April 2026',im:['img/cert-lyec.jpg']},
+{t:'AI Tools in ML Research Papers',o:'Workshops at LAU',w:'May 2026',im:['img/cert-ws.jpg']},
+{t:'LebNet Tech Fellows',o:'Technology and Leadership Fellowship, certificate of completion',w:'June 2025',im:['img/cert-lebnet.jpg']},
+{t:'Lebanese Universities CTF 2025',o:'Semicolon and Google Developer Group Lebanon, with 1,200 students',w:'June 2025',im:['img/cert-ctf.jpg']},
+{t:'Techsplore 2024',o:'All Girls Code, Coding and Beyond: Cosmos Edition',w:'August 2024',im:['img/cert-tech.jpg']},
+{t:'LIFE Scholar',o:'Scholarship and leadership program, 2024 to 2028',w:'July 2024',cover:'img/cert-life-card.jpg',im:['img/cert-life.jpg']},
+{t:'Jahez Pan Arab Employability Forum',o:'INJAZ Al-Arab, certificate of attendance',w:'May 2023',im:['img/cert-injaz.jpg']},
+{t:'Dean\'s Distinguished List',o:'School of Engineering, LAU · every semester',w:'Spring 2026 letter',im:['img/cert-dean.jpg']}];
+const TK=[['python-plain','Python'],['cplusplus-plain','C++'],['java-plain','Java'],['pytorch-original','PyTorch'],['tensorflow-original','TensorFlow'],['keras-plain','Keras'],['scikitlearn-plain','Scikit-learn'],['numpy-plain','NumPy'],['pandas-plain','Pandas'],['mysql-original','MySQL'],['mariadb-original','MariaDB'],['docker-plain','Docker'],['amazonwebservices-plain-wordmark','AWS'],['git-plain','Git'],['react-original','React'],['raspberrypi-line','Raspberry Pi'],['qt-original','Qt'],[0,'Assembly','ASM'],[0,'LTspice','LT'],[0,'Quartus','QS']];
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const card=(p,i,ty,img)=>(img=p.cover?`<img src="${p.cover}" alt="" loading="lazy">`:img,`<article class="pc" style="animation-delay:${i*.07}s"><div class="im">${img}</div><div class="bd"><span class="k">${esc(p.k)}</span><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p><div class="ft"><span>${esc(p.tech.slice(0,3).join(' · '))}</span><button class="dt" data-ty="${ty}" data-i="${i}">Details →</button></div></div></article>`);
+const pane=$('pane');
+function show(t){document.querySelectorAll('.tb button').forEach(b=>b.setAttribute('aria-selected',b.dataset.t==t));
+ if(t=='sw')pane.innerHTML=`<div class="pg">${SW.map((p,i)=>card(p,i,'sw',ART[p.a])).join('')}</div>`;
+ if(t=='hw')pane.innerHTML=`<div class="pg">${HW.map((p,i)=>card(p,i,'hw',SCH[p.s])).join('')}</div>`;
+ if(t=='ce')pane.innerHTML=`<div class="pg">${CE.map((c,i)=>`<article class="pc cert" style="animation-delay:${i*.05}s"><button class="im" data-c="${i}" aria-label="View ${esc(c.t)}"><img src="${c.cover||c.im[0]}" alt="" loading="lazy">${c.im.length>1?`<span class="cnt">${c.im.length} certificates</span>`:''}</button><div class="bd"><span class="k">${esc(c.w)}</span><h3>${esc(c.t)}</h3><p>${esc(c.o)}</p></div></article>`).join('')}</div>`;
+ if(t=='tk')pane.innerHTML=`<div class="ts">${TK.map((k,i)=>`<div class="ti" style="animation-delay:${i*.03}s">${k[0]?`<i class="devicon-${k[0]} colored"></i>`:`<i class="tx">${k[2]}</i>`}<span>${k[1]}</span></div>`).join('')}</div>`}
+document.querySelector('.tb').onclick=e=>{const b=e.target.closest('button');if(b)show(b.dataset.t)};
+show('sw');
+
+/* details dialog */
+const dlg=$('dlg'),mo=$('mo');
+function gallery(ev,fallback){if(!ev||!ev.length)return `<div class="im">${fallback}</div>`;
+ return `<div class="gal"><button class="main" aria-label="Open full size"><img src="${ev[0][0]}" alt="${esc(ev[0][1])}"></button><small class="cap">${esc(ev[0][1])}</small>${ev.length>1?`<div class="th">${ev.map((e,k)=>`<button data-src="${e[0]}" data-cap="${esc(e[1])}" class="${k?'':'on'}"><img src="${e[0]}" alt="${esc(e[1])}" loading="lazy"></button>`).join('')}</div>`:''}</div>`}
+pane.addEventListener('click',e=>{const cb=e.target.closest('[data-c]');if(cb){const c=CE[cb.dataset.c];
+  mo.innerHTML=`<div style="grid-column:1/-1"><span class="k">${esc(c.w)}</span><h3 class="gt">${esc(c.t)}</h3><p>${esc(c.o)}</p></div><div style="grid-column:1/-1">${gallery(c.im.map((x,k)=>[x,c.im.length>1?'Certificate '+(k+1)+' of '+c.im.length:c.t]))}</div>`;mo.classList.add('one');return open()}
+ const b=e.target.closest('.dt');if(!b)return;const hw=b.dataset.ty=='hw',p=(hw?HW:SW)[b.dataset.i];mo.classList.remove('one');
+ const fig=hw?SCH[p.s]:ART[p.a];
+ mo.innerHTML=`<div>${p.ev?gallery(p.ev):`<div class="im">${fig}</div>`}</div>
+ <div><span class="k">${esc(p.k)}${p.when?' · '+esc(p.when):''}</span><h3 class="gt">${esc(p.t)}</h3><p>${esc(p.d)}</p><div class="kf"><h4>Key features</h4><ul>${p.f.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div class="tags">${p.tech.map(x=>`<span class="chip">${esc(x)}</span>`).join('')}</div>${p.link?`<a class="bt p" style="margin-top:18px" href="${p.link[0]}">${esc(p.link[1])} →</a>`:''}</div>`;
+ open()});
+function open(){try{dlg.showModal()}catch(err){dlg.setAttribute('open','')}}
+mo.addEventListener('click',e=>{const t=e.target.closest('.th button');if(t){const g=t.closest('.gal'),m=g.querySelector('.main img');m.src=t.dataset.src;m.alt=t.dataset.cap;g.querySelector('.cap').textContent=t.dataset.cap;g.querySelectorAll('.th button').forEach(x=>x.classList.toggle('on',x==t));return}
+ const mb=e.target.closest('.main');if(mb){const lb=$('lb');lb.querySelector('img').src=mb.querySelector('img').src;lb.hidden=false}});
+$('lb').onclick=()=>$('lb').hidden=true;
+$('dx').onclick=()=>dlg.close();dlg.onclick=e=>{if(e.target==dlg)dlg.close()};
+
+/* experience */
+const RC=`<svg viewBox="0 0 400 300"><rect width="400" height="300" fill="#fff"/><path d="M175 50h50v45h45v50h-45v45h-50v-45h-45v-50h45z" fill="#e1251b"/><text x="200" y="262" text-anchor="middle" font-family="Poppins" font-weight="600" font-size="24" fill="#e1251b">Lebanese Red Cross</text></svg>`;
+const AF=`<svg viewBox="0 0 400 300"><defs><linearGradient id="af" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#312e81"/><stop offset="1" stop-color="#6d28d9"/></linearGradient></defs><rect width="400" height="300" fill="url(#af)"/><circle cx="200" cy="140" r="78" fill="none" stroke="#c4b5fd" stroke-width="2" opacity=".5"/><path d="M122 140h156M200 62c-30 30-30 126 0 156M200 62c30 30 30 126 0 156" fill="none" stroke="#c4b5fd" stroke-width="2" opacity=".5"/><g transform="translate(140,104)"><path d="M0 8c20-10 40-10 60 0v64c-20-10-40-10-60 0z" fill="#fff"/><path d="M60 8c20-10 40-10 60 0v64c-20-10-40-10-60 0z" fill="#e9e5ff"/><path d="M60 8v64" stroke="#6d28d9" stroke-width="2"/></g><text x="200" y="262" text-anchor="middle" font-family="Poppins" font-weight="600" font-size="22" fill="#fff">ABC · English</text></svg>`;
+const VOL=[
+{img:'img/vol-offrejoie.jpg',fit:'contain',bg:'#1d4f91',w:'September 2024',t:'Volunteer',o:'Offre Joie NGO, Mar Mikhael, Beirut',d:'Distributed humanitarian aid to displaced families during the war in Lebanon and ran surveys to find their most urgent needs.'},
+{svg:AF,w:'Online',t:'English Teacher',o:'Samar Organization',d:'Gave free online English courses to girls in Afghanistan who are barred from school, helping them pursue higher education abroad.'},
+{img:'img/vol-blind.jpg',w:'July 2023',t:'Braille Book Typist',o:'Youth Association of the Blind, Beirut',d:'Typed school books so they could be printed in braille, helping blind students keep up academically.'},
+{img:'img/vol-fekra.jpg',w:'August 2023',t:'Math Tutor',o:'Fekra Project, online',d:'Tutored high school students in SAT Mathematics, helping them build problem-solving skills and raise their scores.'},
+{svg:RC,w:'October to November 2022',t:'Volunteer Trainee',o:'Lebanese Red Cross, Tyre',d:'Completed intensive emergency response training: assessing situations, following intervention procedures and giving first aid.'}];
+$('vol').innerHTML=VOL.map(v=>`<article class="rv"><div class="vi"${v.bg?` style="background:${v.bg}"`:''}>${v.svg||`<img src="${v.img}" alt="" loading="lazy" style="object-fit:${v.fit||'cover'}">`}</div><div class="vb"><p class="d">${v.w}</p><h3>${v.t}</h3><p class="o">${v.o}</p><p>${v.d}</p></div></article>`).join('');
+
+/* reveal + nav */
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const links=[...document.querySelectorAll('.nl a')];
+const so=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)links.forEach(a=>a.classList.toggle('cur',a.getAttribute('href')=='#'+x.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+['home','about','portfolio','experience','contact'].forEach(id=>so.observe($(id)));
+}
+</script>
+<style>
+.sch{width:100%;height:100%;display:block}
+.sch .w{fill:none;stroke:#8b83ff;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.sch .fl{stroke:#22d3ee;stroke-dasharray:6 10;animation:dash 1.2s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-16}}
+.sch .bx{fill:#17134a;stroke:#8b83ff;stroke-width:2}
+.sch .lb{fill:#e4dfff;font:500 12px 'JetBrains Mono',monospace}
+.sch .l2{fill:#a8a3c7;font:500 10.5px 'JetBrains Mono',monospace}
+.sch .bg{fill:#eeeaff;font:600 14px Poppins,sans-serif}
+.sch .glow{filter:drop-shadow(0 0 6px #ff4d6d)}
+.sch .blink{animation:bl 1s ease-in-out infinite}@keyframes bl{50%{opacity:.25}}
+.sch .pulse{transform-origin:160px 100px;animation:pl 2.4s ease-out infinite}@keyframes pl{from{transform:scale(.7);opacity:1}to{transform:scale(1.15);opacity:0}}
+</style>
+</body>
+</html>
